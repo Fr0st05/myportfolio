@@ -1,0 +1,22 @@
+/* Nav Bar */
+
+.navbar-nav .nav-link{
+    color: blue;
+    transition: 0.3s;
+    font-size: 1.1rem;
+}
+
+.navbar-nav .nav-link:hover{
+    color: red;
+    text-decoration: underline;
+}
+
+.navbar{
+    background-color: white !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 1);
+}
+
+#hero-section { background: lightgray; padding: 72px;}
+.container {border: 2px solid blue}
+.row { border: 2px solid red; padding: 10px;}
+.col-sm-6 { border: 2px dashed green;padding: 5px;}
